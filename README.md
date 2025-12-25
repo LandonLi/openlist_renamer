@@ -44,6 +44,12 @@ OPENLIST_PASSWORD=your_secure_password
 # TMDB API 令牌 (Read Access Token)
 # 注意：请使用 TMDB 账户设置中生成的长字符串令牌 (Bearer Token)
 TMDB_API_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+
+# [可选] LLM 智能辅助配置
+# 当文件名无法通过正则匹配时，使用 LLM 进行猜测
+LLM_API_KEY=sk-your-llm-api-key
+LLM_BASE_URL=https://api.openai.com/v1
+LLM_MODEL=gpt-3.5-turbo
 ```
 
 ## 使用方法

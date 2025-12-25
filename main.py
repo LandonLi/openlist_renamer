@@ -107,7 +107,7 @@ def main():
     matcher = EpisodeMatcher()
     formatter = NameFormatter()
     
-    matches = matcher.match_files(video_files, season_data['episodes'])
+    matches = matcher.match_files(video_files, season_data['episodes'], parent_path=openlist.current_path)
     
     preview_table = Table(title="重命名预览")
     preview_table.add_column("原始文件名", style="red", no_wrap=True)
